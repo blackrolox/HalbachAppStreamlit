@@ -1,0 +1,5 @@
+streamlit
+magpylib
+numpy
+matplotlib
+scipy
